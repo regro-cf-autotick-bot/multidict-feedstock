@@ -50,7 +50,8 @@ test:
     - benchmarks
   requires:
     - pytest
-    - pytest-codspeed
+    # for BenchmarkFixture.pedantic
+    - pytest-codspeed >=4.0
     - objgraph
     - coverage
     - pip
