@@ -35,9 +35,9 @@ requirements:
     - pip
     - setuptools >=40
   run:
+    - typing-extensions >=4.1.0  # [use_noarch]
     - python >={{ python_min }}  # [use_noarch]
     - python                     # [not use_noarch]
-    - typing-extensions >=4.1.0  # [py<311 or use_noarch]
 
 test:
   source_files:
